@@ -1,6 +1,6 @@
 <div align="center">
   <img src="public/icon/icon.svg" width="96" height="96" alt="Curbox" />
-  <h2>Curbox Browser</h2>
+  <h2>Material Curbox Browser</h2>
 
   <p><b>Mindful friction for the web. Honest usage stats, gentle blocking and focus sessions, all on your device.</b></p>
 
@@ -8,6 +8,9 @@
   [![Discord Server](https://img.shields.io/badge/Discord%20Server-white?style=flat&logo=discord)](https://discord.com/invite/Vs9mwUtuCN)
   [![Telegram Group](https://img.shields.io/badge/Telegram%20Group-blue?style=flat&logo=telegram)](https://t.me/curboxapp)
   [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/pibbkglphadkglpndilhefjkjpojmlie?label=Chrome&logo=googlechrome&logoColor=white&color=444)](https://chromewebstore.google.com/detail/curbox/pibbkglphadkglpndilhefjkjpojmlie)
+
+
+<img width="3473" height="1068" alt="IMG_20261219_105743467" src="https://github.com/user-attachments/assets/5762ab76-21ed-41ff-9d74-00a34fab35a8" />
 
 
 </div>
