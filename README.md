@@ -8,29 +8,31 @@
   [![Discord Server](https://img.shields.io/badge/Discord%20Server-white?style=flat&logo=discord)](https://discord.com/invite/Vs9mwUtuCN)
   [![Telegram Group](https://img.shields.io/badge/Telegram%20Group-blue?style=flat&logo=telegram)](https://t.me/curboxapp)
   [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/pibbkglphadkglpndilhefjkjpojmlie?label=Chrome&logo=googlechrome&logoColor=white&color=444)](https://chromewebstore.google.com/detail/curbox/pibbkglphadkglpndilhefjkjpojmlie)
-  [![Mozilla Add-on](https://img.shields.io/amo/v/curbox?label=Firefox&logo=firefoxbrowser&logoColor=white&color=444)](https://addons.mozilla.org/en-US/firefox/addon/curbox/)
+
 
 </div>
 
 Curbox Browser is the open source browser companion to [Curbox for Android](https://github.com/curbox-app/curbox-android). It helps you reclaim your time online and master your browsing habits with the same tools as the app: honest usage stats, website and keyword blocking, focus sessions with a Pomodoro timer, and mindful nudges that make distracting sites less rewarding. When you hit a block, Curbox puts a calm warning screen in the way instead of a hard wall, so it feels like a pause and not a punishment.
 
+The biggest change is that I changed up the UI and added a new thing called "Extension Lock". Read about it below.
+
 ## Installation
 ### For Chrome based browsers (chrome, helium, brave etc)
-<a href="https://chromewebstore.google.com/detail/curbox/pibbkglphadkglpndilhefjkjpojmlie"><img src="https://img.shields.io/badge/Download%20from-Chrome%20Web%20Store-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Download from Chrome Web Store" height="40"></a>
+Download from releases. 
 
-### For Firefox based browsers (firefox, tor, librewolf etc)
-<a href="https://addons.mozilla.org/en-US/firefox/addon/curbox/"><img src="https://img.shields.io/badge/Download%20from-Firefox%20Add--ons-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Download from Firefox Add-ons" height="40"></a>
 
 ### Screenshots
 
 <div align="center">
 <table>
 	<tr>
-		<td><img src="docs/screenshots/usage.png" width="160" alt="Usage stats"></td>
-		<td><img src="docs/screenshots/focus.png" width="160" alt="Pomodoro focus session"></td>
-		<td><img src="docs/screenshots/focus-setup.png" width="160" alt="Focus setup sheet"></td>
-		<td><img src="docs/screenshots/reducers.png" width="160" alt="Reducers"></td>
-		<td><img src="docs/screenshots/warning.png" width="160" alt="Warning screen on a blocked site"></td>
+		<td><img src="https://github.com/user-attachments/assets/d852546a-7d0c-4215-9402-6c98587f6153" width="600" height="1000" alt="Extension Lock"><td>
+		<td><img src="https://github.com/user-attachments/assets/eb120d12-157e-45d5-baa2-3cfa344e7821" height="1000" width="600" alt="App Reducers"</td>
+		<td><img src="docs/screenshots/focus-setup.png" height="800" width="480" alt="Focus setup sheet"></td>
+		<td><img src="https://github.com/user-attachments/assets/1a2e6857-5c54-4f59-a519-245b4530d4b0" width="600" height="1000" alt="Usage Stats"/
+></td>
+		<td><img src="https://github.com/user-attachments/assets/9bafd1dd-6a14-4a55-bba1-d295935bfec7" <img width="600" height="1000" alt="Screenshot 2026-12-19 at 10 30 08 AM" />
+</td>
 	</tr>
 </table>
 </div>
@@ -47,7 +49,7 @@ Most screen time tools are closed source, which raises fair questions about whet
 ### Platforms
 
 - Android: [curbox-app/curbox-android](https://github.com/curbox-app/curbox-android)
-- Browser extension (this repository): [Chrome Web Store](https://chromewebstore.google.com/detail/curbox/pibbkglphadkglpndilhefjkjpojmlie) for Chrome, Brave, Edge, Helium and other Chromium browsers, and [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/curbox/)
+- Browser extension (this repository): [Chrome Web Store](https://chromewebstore.google.com/detail/curbox/pibbkglphadkglpndilhefjkjpojmlie) for Chrome, Brave, Edge, Helium and other Chromium browsers.
 - iOS (coming soon)
 
 ### How to install
@@ -57,7 +59,6 @@ The easiest way is to install Curbox from your browser's store. Updates arrive a
 | Browser | Install |
 | --- | --- |
 | Chrome, Brave, Edge, Helium and other Chromium browsers | [Chrome Web Store](https://chromewebstore.google.com/detail/curbox/pibbkglphadkglpndilhefjkjpojmlie) |
-| Firefox (desktop and Android) | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/curbox/) |
 
 You can also [read the docs](https://curbox.app/docs) for step by step instructions.
 
@@ -152,7 +153,7 @@ Videos and music behind the warning screen pause, and they cannot start again un
 | Browser | Build | Store | Notes |
 | --- | --- | --- | --- |
 | Chrome, Brave, Edge, Helium and other Chromium browsers | Manifest V3 | [Chrome Web Store](https://chromewebstore.google.com/detail/curbox/pibbkglphadkglpndilhefjkjpojmlie) | Full support |
-| Firefox | Manifest V2 | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/curbox/) | Full support. Built to also run on Firefox for Android, where the app opens as a tab. |
+
 
 #### Why Curbox asks for each permission
 
@@ -198,6 +199,8 @@ We welcome contributions from the community! If you want to help improve Curbox,
 3. Commit your changes with a clear message.
 4. Push to your branch.
 5. Create a new Pull Request.
+
+
 
 Sites change their layouts often, so help with keeping the UI Hider rules working and finding new ways to hide distracting parts of the web is especially appreciated. Please don't open a PR if you "vibe code" and have no idea what the code does. In that case, just open an issue with the feature request.
 
