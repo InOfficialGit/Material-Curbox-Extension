@@ -52,16 +52,17 @@ Most screen time tools are closed source, which raises fair questions about whet
 ### Platforms
 
 - Android: [curbox-app/curbox-android](https://github.com/curbox-app/curbox-android)
-- Browser extension (this repository): [Chrome Web Store](https://chromewebstore.google.com/detail/curbox/pibbkglphadkglpndilhefjkjpojmlie) for Chrome, Brave, Edge, Helium and other Chromium browsers.
+- Browser extension (this repository)
 - iOS (coming soon)
 
 ### How to install
 
-The easiest way is to install Curbox from your browser's store. Updates arrive automatically.
+The easiest way is to install Curbox from the releases. Updates arrive there.
+For now use the backup and restore function to save your history with the next update.
 
 | Browser | Install |
 | --- | --- |
-| Chrome, Brave, Edge, Helium and other Chromium browsers | [Chrome Web Store](https://chromewebstore.google.com/detail/curbox/pibbkglphadkglpndilhefjkjpojmlie) |
+| Chrome, Brave, Edge, Helium and other Chromium browsers |
 
 You can also [read the docs](https://curbox.app/docs) for step by step instructions.
 
@@ -81,13 +82,6 @@ npm run build:firefox  # Firefox build   ->  .output/firefox-mv2
 3. Turn on **Developer mode**.
 4. Click **Load unpacked** and choose the `.output/chrome-mv3` folder.
 
-#### Firefox
-
-1. Run `npm install` and then `npm run build:firefox`.
-2. Open `about:debugging` and click **This Firefox**.
-3. Click **Load Temporary Add-on** and choose any file inside `.output/firefox-mv2`.
-
-> Firefox removes temporary add-ons when you restart the browser.
 
 </details>
 
@@ -106,6 +100,7 @@ Curbox goes beyond simple site timers. It targets the specific triggers that lea
 - **Private by Design:** Usage is stored one day at a time and kept for four weeks, then cleared automatically.
 
 #### Blocking & Control
+- **Extension Lock:** Blocks the extension manager to stop you from impulsively turn off the extension.
 - **Website Blocker:** Put sites into groups and combine the same controls as the Android app:
   - **Active hours:** all day, one daily schedule, or different time ranges for each weekday, including ranges that run past midnight.
   - **Usage limits:** only browsing inside the active hours counts. A zero minute limit blocks the site for the whole window.
