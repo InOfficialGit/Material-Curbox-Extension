@@ -2,7 +2,7 @@
   <img src="public/icon/icon.svg" width="96" height="96" alt="Curbox" />
   <h2>Material Curbox Browser</h2>
 
-  <p><b>Mindful friction for the web. Honest usage stats, gentle blocking and focus sessions, all on your device.</b></p>
+  <p><b>[WARNING] Heavily vibeoded (I'm a designer) to my exact personal needs, please report any issues you find.</b></p>
 
   [![GitHub contributors](https://img.shields.io/github/contributors/curbox-app/curbox-extension)](https://github.com/curbox-app/curbox-extension/graphs/contributors)
   [![Discord Server](https://img.shields.io/badge/Discord%20Server-white?style=flat&logo=discord)](https://discord.com/invite/Vs9mwUtuCN)
